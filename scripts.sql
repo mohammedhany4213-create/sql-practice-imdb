@@ -98,4 +98,36 @@ GO
 --OFFSET (@Page - 1 ) * @PageSize ROWS
 --FETCH NEXT @PageSize ROWS ONLY ;
 
+/*================End of excercise (3) ==============*/
 
+/* ================= 4) LIKE Solution ================= */
+
+--22
+--SELECT * FROM Movies
+--WHERE title LIKE '*%' ;
+
+--23
+--SELECT * FROM Movies
+--WHERE title LIKE '%Man' ;
+
+--24
+--SELECT * FROM Movies
+--WHERE title LIKE '%night%' ;
+
+--25
+--SELECT * FROM Movies
+--WHERE LEN(title) = 4;
+
+--26
+--SELECT * FROM Movies
+--WHERE title LIKE '[0-9]%' ;
+
+--27
+--SELECT * FROM Movies
+--WHERE title LIKE '[A-C]%' ;
+
+--28
+--SELECT * FROM Movies
+--WHERE title LIKE '%[%]%' ;
+
+/*================End of excercise (4) ==============*/
