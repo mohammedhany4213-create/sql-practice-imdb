@@ -131,3 +131,39 @@ GO
 --WHERE title LIKE '%[%]%' ;
 
 /*================End of excercise (4) ==============*/
+
+/* ================= 5) NULL Solution ================= */
+
+--29
+--SELECT COUNT(*) AS filmWithNORunTime FROM Movies
+--WHERE runtimeMinutes IS NULL ;
+
+--30
+--SELECT COUNT(*) AS filmWithNoGenres FROM Movies
+--WHERE genres IS NULL ;
+
+--31
+--SELECT title, ISNULL(runtimeMinutes , 0) AS runtimeMinutes
+--FROM Movies ;
+
+--32
+--SELECT title,COALESCE(runtimeMinutes, 0) AS runtimeMinutes
+--FROM Movies;
+
+--33
+--SELECT * FROM Movies 
+--WHERE startYear IS NOT NULL 
+--AND runtimeMinutes IS NULL ;
+
+--34
+--SELECT COUNT(*) AS NumFilms FROM Movies  ; --754357
+--SELECT COUNT(runtimeMinutes) AS NumFilmsWithRuntime FROM Movies --486630  ;
+
+--35
+--SELECT AVG(runtimeMinutes * 1.0) AS AverageRuntime FROM Movies ; --90.013829
+--SELECT AVG(ISNULL(runtimeMinutes , 0) * 1.0) AS AverageRuntimeAfterISNULL FROM Movies ; --58.067241
+--The AVG Before ISNULL skips the film with NULL runtime but after set the it to 0 it calculates the total over the real number
+
+/*================End of excercise (5) ==============*/
+
+
