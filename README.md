@@ -59,7 +59,8 @@ erDiagram
 |---|---|
 | 🛠️ `imdb_load.sql` | Creates the `Imdb` database and loads the data |
 | 📘 `imdb_sql_basics.sql` | Lessons with examples |
-| 🏋️ `imdb_exercises.sql` | 150 exercises and my solutions (in progress) |
+| 🏋️ `imdb_exercises.sql` | 150 exercises |
+| `scripts.sql` | Solution for the exercises |
 
 ## 🚀 Getting Started
 
