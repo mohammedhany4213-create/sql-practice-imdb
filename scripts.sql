@@ -1,4 +1,4 @@
-USE Imdb ;
+﻿USE Imdb ;
 GO
 
 /* ================= 1) SELECT & TOP Solutions ================= */
@@ -61,4 +61,41 @@ GO
 
 
 /*================End of excercise (2) ==============*/
+
+/* ================= 3) ORDER BY و DISTINCT Solution ================= */
+
+--15
+--SELECT TOP 20 * FROM Movies 
+--ORDER BY runtimeMinutes DESC ;
+
+--16
+--SELECT TOP 20 * FROM Movies
+--WHERE runtimeMinutes IS NOT NULL 
+--ORDER BY runtimeMinutes ASC ;
+
+--17
+--SELECT * FROM Movies
+--ORDER BY title ASC , startYear DESC ;
+
+--18
+--SELECT TOP 10 m.title , r.numVotes
+--FROM Movies m 
+--JOIN Ratings r ON r.tconst = m.tconst 
+--ORDER BY r.numVotes DESC ;
+
+--19
+--SELECT DISTINCT startYear FROM Movies 
+--ORDER BY startYear  ;
+
+--20
+--SELECT DISTINCT averageRating FROM Ratings
+--ORDER BY averageRating ;
+
+--21
+--DECLARE @Page int = 3, @PageSize int = 20;
+--SELECT * FROM Movies
+--ORDER BY title , tconst
+--OFFSET (@Page - 1 ) * @PageSize ROWS
+--FETCH NEXT @PageSize ROWS ONLY ;
+
 
