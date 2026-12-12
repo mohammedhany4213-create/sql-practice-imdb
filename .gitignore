@@ -1,0 +1,5 @@
+*.tsv
+*.tsv.gz
+*.mdf
+*.ldf
+*.bak
