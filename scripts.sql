@@ -166,4 +166,31 @@ GO
 
 /*================End of excercise (5) ==============*/
 
+/* ================= 6) Aggregates Solution ================= */
 
+--36
+--SELECT COUNT(*) AS NumFilms FROM Movies
+
+--37
+--SELECT MAX(runtimeMinutes) AS LongestRuntime FROM Movies;
+--SELECT MIN(runtimeMinutes) AS ShortestRunTime FROM Movies;
+
+--38
+--SELECT CAST(AVG(averageRating * 1.0) AS decimal(10 , 2) ) AS AverageRating
+--FROM Ratings ;
+
+--39
+--SELECT SUM(CAST(numVotes AS BIGINT)) AS NumberOfVotes FROM Ratings ;
+
+--40
+--SELECT COUNT(DISTINCT startYear) AS DistinctYearsNum 
+--FROM Movies;
+
+--41
+--SELECT COUNT(*) AS FilmsOf2015,
+--CAST(AVG(runtimeMinutes * 1.0) AS DECIMAL(10, 2)) AS AverageRunTime
+--FROM Movies
+--WHERE startYear = 2015;
+
+
+/*================End of excercise (6) ==============*/
